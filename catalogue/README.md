@@ -2,11 +2,11 @@
 
 # Design catalogue
 
-447 tools across 18 sections, scraped from [Designeer](https://designeer.xyz) on
+449 tools across 18 sections, scraped from [Designeer](https://designeer.xyz) on
 2026-10-07 plus hand-picked additions, researched one by one. Each tool has its
 own doc with source URL, paywall, how to use, examples, and agent notes.
 
-**Paywall overview:** 292 free · 125 freemium · 20 paid · 10 unknown.
+**Paywall overview:** 294 free · 125 freemium · 20 paid · 10 unknown.
 
 | Section                                                      | Tools | Free | Freemium | Paid | What it covers                                                                       |
 | ------------------------------------------------------------ | ----- | ---- | -------- | ---- | ------------------------------------------------------------------------------------ |
@@ -20,7 +20,7 @@ own doc with source URL, paywall, how to use, examples, and agent notes.
 | [Color](./tools/color/README.md)                             | 5     | 5    | 0        | 0    | Color palette generators, contrast checkers, and color math.                         |
 | [3D](./tools/3d/README.md)                                   | 9     | 9    | 0        | 0    | 3D modeling tools and WebGL rendering engines online.                                |
 | [Shaders](./tools/shaders/README.md)                         | 8     | 6    | 2        | 0    | Interactive fragment shaders, procedural noise, and canvas effects.                  |
-| [Icons](./tools/icons/README.md)                             | 30    | 25   | 5        | 0    | Crisp icon families and glyphs for modern interfaces.                                |
+| [Icons](./tools/icons/README.md)                             | 32    | 27   | 5        | 0    | Crisp icon families and glyphs for modern interfaces.                                |
 | [Utilities](./tools/utilities/README.md)                     | 35    | 25   | 7        | 0    | Developer utilities that accelerate frontend workflows.                              |
 | [Desktop](./tools/desktop/README.md)                         | 12    | 4    | 4        | 4    | Native macOS and desktop utility apps for productivity.                              |
 | [Video & Capture](./tools/video-capture/README.md)           | 13    | 6    | 6        | 1    | Screen recording software, timeline editors, and demo tools.                         |

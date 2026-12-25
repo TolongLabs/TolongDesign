@@ -16684,6 +16684,86 @@
    "last_verified": "2026-11-13",
    "install": "bun install --cwd collections/agent-video\nbun run --cwd collections/agent-video demo",
    "doc": "catalogue/tools/video-capture/tolong-agent-video.md"
+  },
+  {
+   "name": "Radix Icons",
+   "slug": "radix-icons",
+   "section": "Icons",
+   "section_slug": "icons",
+   "source_url": "https://www.radix-ui.com/icons",
+   "designeer_url": "https://www.radix-ui.com/icons",
+   "designeer_blurb": "A crisp set of 15×15 icons designed by the WorkOS team.",
+   "paywall": "free",
+   "pricing_summary": "The complete icon set and React package are free under MIT; no paid tier is published.",
+   "open_source": true,
+   "license": "MIT",
+   "category_tags": [
+    "icon-library",
+    "svg",
+    "react",
+    "outline",
+    "compact"
+   ],
+   "best_for": [
+    "dense product ui",
+    "design tools",
+    "small icon sizes"
+   ],
+   "stack": [
+    "react",
+    "svg"
+   ],
+   "execution_mode": "package",
+   "surface": [
+    "web-ui"
+   ],
+   "status": "active",
+   "agent_friendly": true,
+   "last_verified": "2026-12-26",
+   "install": "bun add @radix-ui/react-icons",
+   "doc": "catalogue/tools/icons/radix-icons.md"
+  },
+  {
+   "name": "Solar",
+   "slug": "solar",
+   "section": "Icons",
+   "section_slug": "icons",
+   "source_url": "https://solar-icons.dev/",
+   "designeer_url": "https://solar-icons.dev/",
+   "designeer_blurb": "A smooth-cornered icon catalogue in six styles, originally designed by 480 Design.",
+   "paywall": "free",
+   "pricing_summary": "All icons and packages are free; the original icons are CC BY 4.0 and require attribution. No paid tier is published.",
+   "open_source": true,
+   "license": "CC-BY-4.0 (original icons), MIT (code and new icons)",
+   "category_tags": [
+    "icon-library",
+    "svg",
+    "react",
+    "duotone",
+    "multi-style",
+    "rounded"
+   ],
+   "best_for": [
+    "soft rounded interfaces",
+    "duotone styles",
+    "multi-style systems"
+   ],
+   "stack": [
+    "react",
+    "vue",
+    "svelte",
+    "svg"
+   ],
+   "execution_mode": "package",
+   "surface": [
+    "web-ui",
+    "mobile-ui"
+   ],
+   "status": "active",
+   "agent_friendly": true,
+   "last_verified": "2026-12-26",
+   "install": "bun add @solar-icons/react",
+   "doc": "catalogue/tools/icons/solar.md"
   }
  ]
 }
